@@ -1,0 +1,7 @@
+Model,Configuration,Average Precision
+Random Forest,"{'n_estimators': 100, 'max_depth': 10, 'min_samples_leaf': 5}",0.40999778836788725
+Random Forest,"{'n_estimators': 150, 'max_depth': 15, 'min_samples_leaf': 3}",0.4036528277575507
+Random Forest,"{'n_estimators': 200, 'max_depth': None, 'min_samples_leaf': 2}",0.41790387285278446
+Gradient Boosting,"{'n_estimators': 80, 'learning_rate': 0.05, 'max_depth': 2}",0.36041535548601555
+Gradient Boosting,"{'n_estimators': 100, 'learning_rate': 0.1, 'max_depth': 3}",0.39596185805794265
+Gradient Boosting,"{'n_estimators': 150, 'learning_rate': 0.05, 'max_depth': 3}",0.4199000726582407
